@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My numbers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F2EC}
+a{color:#1F56B3}a:hover{color:#163F85}
+button{font-family:inherit}
+</style>
+</head>
+<body>
+<div style="width: 430px; min-height: 2140px; box-sizing: border-box; background: #F4F2EC; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1C1C1A; padding: 28px 20px 40px; display: flex; flex-direction: column; gap: 18px">
+
+<a href="Home.html" style="font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F56B3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>Home</a>
+
+<div style="font-size: 30px; font-weight: 700; line-height: 1.15">My numbers</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button style="height: 52px; border-radius: 12px; border: 3px solid #1F56B3; background: #E3ECFA; font-size: 19px; font-weight: 700; color: #163F85">Last 7 days</button>
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 19px; font-weight: 700; color: #1C1C1A">Last 30 days</button>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; border: 1px solid #E2DED3">
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 12px; height: 12px; border-radius: 6px; background: #C8322B"></div><div style="font-size: 22px; font-weight: 700">Blood pressure</div></div>
+<div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 44px; font-weight: 700">106/67</span><span style="font-size: 18px; color: #4A4943">average, 11 readings</span></div>
+<svg width="350" height="150" viewBox="0 0 350 150" role="img" aria-label="Blood pressure readings over the last 7 days">
+<line x1="34" x2="340" y1="111.5" y2="111.5" stroke="#E2DED3"></line>
+<line x1="34" x2="340" y1="68" y2="68" stroke="#E2DED3"></line>
+<line x1="34" x2="340" y1="24.5" y2="24.5" stroke="#E2DED3"></line>
+<text x="26" y="115.5" text-anchor="end" font-size="13" fill="#4A4943">60</text>
+<text x="26" y="72" text-anchor="end" font-size="13" fill="#4A4943">90</text>
+<text x="26" y="28.5" text-anchor="end" font-size="13" fill="#4A4943">120</text>
+<polyline points="34.0,49.2 63.6,39.0 93.2,24.5 122.8,43.3 152.4,39.0 182.0,41.9 211.6,33.2 241.2,27.4 270.8,69.4 300.4,60.8 330.0,60.8" fill="none" stroke="#1F56B3" stroke-width="3"></polyline>
+<polyline points="34.0,111.5 63.6,91.2 93.2,114.4 122.8,112.9 152.4,107.2 182.0,110.1 211.6,88.3 241.2,101.3 270.8,94.1 300.4,91.2 330.0,91.2" fill="none" stroke="#D9730D" stroke-width="3"></polyline>
+<circle cx="330" cy="60.8" r="5" fill="#1F56B3"></circle>
+<circle cx="330" cy="91.2" r="5" fill="#D9730D"></circle>
+<text x="34" y="144" font-size="13" fill="#4A4943">Sat 11/21</text>
+<text x="340" y="144" text-anchor="end" font-size="13" fill="#4A4943">Fri 11/27</text>
+</svg>
+<div style="display: flex; gap: 18px; font-size: 16px; color: #4A4943">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 4px; background: #1F56B3; border-radius: 2px"></span>Top number</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 4px; background: #D9730D; border-radius: 2px"></span>Bottom number</span>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; border: 1px solid #E2DED3">
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 12px; height: 12px; border-radius: 6px; background: #C8322B"></div><div style="font-size: 22px; font-weight: 700">Pulse</div></div>
+<div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 44px; font-weight: 700">81</span><span style="font-size: 18px; color: #4A4943">average · <strong style="color: #A3241E">2 readings over 100</strong></span></div>
+<svg width="350" height="150" viewBox="0 0 350 150" role="img" aria-label="Pulse readings over the last 7 days, two above 100">
+<line x1="34" x2="340" y1="126" y2="126" stroke="#E2DED3"></line>
+<line x1="34" x2="340" y1="68" y2="68" stroke="#C8322B" stroke-width="1.5" opacity="0.6"></line>
+<line x1="34" x2="340" y1="10" y2="10" stroke="#E2DED3"></line>
+<text x="26" y="130" text-anchor="end" font-size="13" fill="#4A4943">50</text>
+<text x="26" y="72" text-anchor="end" font-size="13" fill="#A3241E">100</text>
+<text x="26" y="14" text-anchor="end" font-size="13" fill="#4A4943">150</text>
+<polyline points="34.0,95.8 63.6,97.0 93.2,106.3 122.8,113.2 152.4,98.2 182.0,116.7 211.6,62.2 241.2,99.3 270.8,15.8 300.4,98.2 330.0,91.2" fill="none" stroke="#1F56B3" stroke-width="3"></polyline>
+<circle cx="211.6" cy="62.2" r="6" fill="#C8322B"></circle>
+<circle cx="270.8" cy="15.8" r="6" fill="#C8322B"></circle>
+<circle cx="330" cy="91.2" r="5" fill="#1F56B3"></circle>
+<text x="34" y="144" font-size="13" fill="#4A4943">Sat 11/21</text>
+<text x="340" y="144" text-anchor="end" font-size="13" fill="#4A4943">Fri 11/27</text>
+</svg>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; border: 1px solid #E2DED3">
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 12px; height: 12px; border-radius: 6px; background: #B8860B"></div><div style="font-size: 22px; font-weight: 700">Bowel movements</div></div>
+<div style="font-size: 18px; color: #4A4943">Loosest of each day (1 hard · 4 normal · 7 watery)</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #F6D9D7; color: #8E1F1A; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</div><span style="font-size: 14px; color: #4A4943">Sat</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #F6D9D7; color: #8E1F1A; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</div><span style="font-size: 14px; color: #4A4943">Sun</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #FBE7CF; color: #7A4508; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">6</div><span style="font-size: 14px; color: #4A4943">Mon</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #F6D9D7; color: #8E1F1A; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</div><span style="font-size: 14px; color: #4A4943">Tue</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #F6D9D7; color: #8E1F1A; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</div><span style="font-size: 14px; color: #4A4943">Wed</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #F6D9D7; color: #8E1F1A; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</div><span style="font-size: 14px; color: #4A4943">Thu</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><div style="width: 100%; height: 52px; border-radius: 10px; background: #DCEFE0; color: #1E5B2E; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center">5</div><span style="font-size: 14px; color: #4A4943">Fri</span></div>
+</div>
+<div style="font-size: 18px"><strong>5 of 7 days</strong> had a watery (Type 7). Today was a 5, the best day this week.</div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 14px; border: 2px solid #1F56B3">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F56B3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.5-4.5"></path></svg>
+<div style="font-size: 22px; font-weight: 700">Patterns we noticed</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E2DED3; padding-bottom: 14px">
+<span style="align-self: flex-start; font-size: 14px; font-weight: 700; color: #1E5B2E; background: #DCEFE0; border-radius: 12px; padding: 3px 10px">Likely pattern</span>
+<div style="font-size: 19px; line-height: 1.35">Your pulse runs higher when the cuff shows AFib: <strong>80</strong> on average, compared with <strong>66</strong> when it doesn't.</div>
+<div style="font-size: 15px; color: #4A4943">Based on 18 AFib readings and only 6 without. Two very fast readings (137, 145) pull the AFib average up, so this will firm up with more data.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E2DED3; padding-bottom: 14px">
+<span style="align-self: flex-start; font-size: 14px; font-weight: 700; color: #7A4508; background: #FBE7CF; border-radius: 12px; padding: 3px 10px">Worth watching</span>
+<div style="font-size: 19px; line-height: 1.35">Your two lowest top numbers (87 and 89) came on the same readings as your two fastest pulses, both on bad diarrhea days.</div>
+<div style="font-size: 15px; color: #4A4943">Only 2 times so far. Worth mentioning to your doctor.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E2DED3; padding-bottom: 14px">
+<span style="align-self: flex-start; font-size: 14px; font-weight: 700; color: #4A4943; background: #EDEBE4; border-radius: 12px; padding: 3px 10px">No real difference</span>
+<div style="font-size: 19px; line-height: 1.35">Evenings run a little higher than mornings (110/71 vs 103/70), but not by enough to be sure yet.</div>
+<div style="font-size: 15px; color: #4A4943">Based on 12 morning and 12 evening readings</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="align-self: flex-start; font-size: 14px; font-weight: 700; color: #4A4943; background: #EDEBE4; border-radius: 12px; padding: 3px 10px">Too early to tell</span>
+<div style="font-size: 19px; line-height: 1.35">Food and bowel movements: keep logging meals. After about 2 weeks we'll check whether certain foods tend to come before loose stools.</div>
+<div style="font-size: 15px; color: #4A4943">2 meals logged so far</div>
+</div>
+
+<div style="font-size: 15px; color: #4A4943; background: #F4F2EC; border-radius: 10px; padding: 10px 12px">These are patterns in your log, not a diagnosis. Share them with your doctor.</div>
+</div>
+
+
+</div>
+</body>
+</html>

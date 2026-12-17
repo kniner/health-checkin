@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood pressure check-in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F2EC}
+a{color:#1F56B3}a:hover{color:#163F85}
+input,textarea,button{font-family:inherit}
+</style>
+</head>
+<body>
+<div style="width: 430px; min-height: 1580px; box-sizing: border-box; background: #F4F2EC; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1C1C1A; padding: 28px 20px 40px; display: flex; flex-direction: column; gap: 18px">
+
+<a href="Home.html" style="font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F56B3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>Home</a>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 30px; font-weight: 700; line-height: 1.15">Blood pressure check-in</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div style="font-size: 19px; color: #4A4943">Fri 11/27 · PM</div>
+<a href="#" style="font-size: 17px; font-weight: 700; text-decoration: underline">Change date</a>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 18px; border: 1px solid #E2DED3">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end; justify-content: center; text-align: center">Top number</span>
+<input type="number" value="95" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end; justify-content: center; text-align: center">Bottom number</span>
+<input type="number" value="74" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end; justify-content: center; text-align: center">Pulse</span>
+<input type="number" value="80" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 18px; font-weight: 700">Did the screen show AFib?</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<button style="height: 56px; border-radius: 12px; border: 3px solid #1F56B3; background: #E3ECFA; font-size: 20px; font-weight: 700; color: #163F85">Yes</button>
+<button style="height: 56px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 20px; font-weight: 700; color: #1C1C1A">No</button>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 18px; font-weight: 700">Did it show irregular heartbeat (IR)?</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<button style="height: 56px; border-radius: 12px; border: 3px solid #1F56B3; background: #E3ECFA; font-size: 20px; font-weight: 700; color: #163F85">Yes</button>
+<button style="height: 56px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 20px; font-weight: 700; color: #1C1C1A">No</button>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 18px; font-weight: 700">How many readings did it take?</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 20px; font-weight: 700; color: #1C1C1A">1</button>
+<button style="height: 52px; border-radius: 12px; border: 3px solid #1F56B3; background: #E3ECFA; font-size: 20px; font-weight: 700; color: #163F85">2</button>
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 20px; font-weight: 700; color: #1C1C1A">3</button>
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 20px; font-weight: 700; color: #1C1C1A">Many</button>
+</div>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 18px; border: 1px solid #E2DED3; display: flex; flex-direction: column">
+<button aria-expanded="true" style="min-height: 60px; border: none; background: transparent; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; color: #1C1C1A">
+<span style="display: flex; align-items: center; gap: 10px"><span style="width: 12px; height: 12px; border-radius: 6px; background: #1F56B3"></span><span style="font-size: 20px; font-weight: 700">Finger monitor</span><span style="font-size: 16px; color: #4A4943">optional</span></span>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1C1C1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg>
+</button>
+<div style="padding: 0 20px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-size: 17px; color: #4A4943">From the clip-on monitor. Leave blank if you didn't use it.</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end">Pulse</span>
+<input type="number" value="" placeholder="–" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end">Oxygen (O2 %)</span>
+<input type="number" value="" placeholder="–" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #4A4943"><span style="min-height: 42px; line-height: 1.3; display: flex; align-items: flex-end">PI %</span>
+<input type="number" value="" placeholder="–" style="height: 64px; border: 2px solid #8A877C; border-radius: 12px; font-size: 30px; font-weight: 700; text-align: center; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+</div>
+<div style="font-size: 16px; color: #4A4943; background: #F4F2EC; border-radius: 10px; padding: 10px 12px">PI is the signal strength, shown as a %. Under 0.4 means a weak reading; try again with a warm hand.</div>
+</div>
+</div>
+
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 18px; font-weight: 700">Notes (optional)
+<textarea style="height: 80px; border: 2px solid #8A877C; border-radius: 12px; font-size: 18px; padding: 12px 14px; color: #1C1C1A; background: #FFFFFF; box-sizing: border-box; width: 100%; font-weight: 400; resize: none"></textarea></label>
+
+<button style="height: 68px; border-radius: 16px; border: none; background: #1F56B3; color: #FFFFFF; font-size: 24px; font-weight: 700">Save reading</button>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 17px; color: #4A4943; text-align: center">Didn't take a reading?</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 18px; font-weight: 700; color: #1C1C1A">Hunting</button>
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 18px; font-weight: 700; color: #1C1C1A">Forgot</button>
+<button style="height: 52px; border-radius: 12px; border: 2px solid #8A877C; background: #FFFFFF; font-size: 18px; font-weight: 700; color: #1C1C1A">Skipped</button>
+</div>
+</div>
+
+
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 20px 8px; border: 1px solid #E2DED3; display: flex; flex-direction: column">
+<div style="font-size: 19px; font-weight: 700; padding-bottom: 4px">Earlier today</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 0; "><span style="display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0"><span style="font-size: 16px; color: #4A4943">9:30 AM</span><span style="font-size: 18px; font-weight: 700; line-height: 1.3">95/74 · pulse 80</span></span><a href="BPCheckin.html" style="min-height: 48px; padding: 0 18px; border-radius: 12px; border: 2px solid #1F56B3; font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; flex: none">Edit</a></div>
+</div>
+
+</div>
+</body>
+</html>
